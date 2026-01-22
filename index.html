@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kawah Putih - Wisata Alam</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* RESET */
+* {margin:0; padding:0; box-sizing:border-box;}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background:#f5f5f5;
+  color:#222;
+}
+
+/* NAVBAR */
+.navbar {
+  width:100%;
+  padding:15px 30px;
+  background:#ffffff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:10;
+}
+
+/* HERO */
+.hero {
+  height:90vh;
+  background:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80') center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  color:white;
+  margin-top:70px;
+}
+
+.hero h1 {
+  font-size:3rem;
+  text-shadow:2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.hero p {
+  margin-top:15px;
+  font-size:1.2rem;
+  max-width:600px;
+}
+
+/* SECTION */
+.section {
+  padding:60px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.section h2 {
+  font-size:2rem;
+  margin-bottom:15px;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+
+.gallery img {
+  width:100%;
+  border-radius:10px;
+}
+
+/* FOOTER */
+.footer {
+  background:#111;
+  color:#ddd;
+  padding:20px;
+  text-align:center;
+  margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h3>Kawah Putih</h3>
+  <nav>
+    <a href="#" style="margin-right:15px;">Home</a>
+    <a href="#" style="margin-right:15px;">Gallery</a>
+    <a href="#" style="margin-right:15px;">Info</a>
+    <a href="#">Contact</a>
+  </nav>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Wisata Alam Kawah Putih</h1>
+    <p>Destinasi eksotis di Ciwidey Bandung dengan keindahan alam yang memukau, memadukan danau belerang dan suasana m mistis yang menenangkan.</p>
+  </div>
+</div>
+
+<!-- SECTION DESKRIPSI -->
+<div class="section">
+  <h2>Tentang Kawah Putih</h2>
+  <p>Kawah Putih adalah sebuah danau kawah vulkanik yang terletak di Ciwidey, Bandung. Tempat ini terkenal dengan air berwarna putih kehijauan yang berubah-ubah sesuai kondisi udara. Sangat cocok untuk wisata keluarga, fotografi, hingga sesi pre-wedding.</p>
+</div>
+
+<!-- GALLERY -->
+<div class="section">
+  <h2>Galeri Kawah Putih</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80">
+    <img src="https://images.unsplash.com/photo-1519817914152-22a51a0d0a6e?auto=format&fit=crop&w=600&q=80">
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  &copy; 2025 Kawah Putih — All Rights Reserved.
+</div>
+
+</body>
+</html>
