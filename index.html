@@ -1,134 +1,147 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-<meta charset="UTF-8">
-<title>Kawah Putih - Wisata Alam</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style>
-/* RESET */
-* {margin:0; padding:0; box-sizing:border-box;}
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Fahri Gunawan</title>
 
-/* BODY */
-body {
-  font-family: Arial, sans-serif;
-  background:#f5f5f5;
-  color:#222;
-}
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-/* NAVBAR */
-.navbar {
-  width:100%;
-  padding:15px 30px;
-  background:#ffffff;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  box-shadow:0 2px 10px rgba(0,0,0,0.1);
-  position:fixed;
-  top:0;
-  left:0;
-  z-index:10;
-}
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-/* HERO */
-.hero {
-  height:90vh;
-  background:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80') center/cover;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:20px;
-  color:white;
-  margin-top:70px;
-}
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body { background: var(--light); color: var(--dark); line-height: 1.7; }
+        section { padding: 100px 10%; }
+        h2.section-title { text-align: center; font-size: 2.3rem; margin-bottom: 50px; }
+        h2.section-title span { color: var(--primary); }
 
-.hero h1 {
-  font-size:3rem;
-  text-shadow:2px 2px 6px rgba(0,0,0,0.6);
-}
+        header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 10%; background: rgba(255,255,255,.95);
+            box-shadow: 0 2px 15px rgba(0,0,0,.05);
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; text-decoration: none; color: var(--dark); }
+        .logo span { color: var(--primary); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { text-decoration: none; color: var(--dark); font-weight: 500; }
 
-.hero p {
-  margin-top:15px;
-  font-size:1.2rem;
-  max-width:600px;
-}
+        .hero {
+            height: 100vh; display: flex; align-items: center; justify-content: space-between;
+            background: linear-gradient(135deg,#eff6ff,#fff);
+        }
+        .hero h1 { font-size: 3.5rem; }
+        .hero span { color: var(--primary); }
+        .hero img {
+            width: 350px;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            box-shadow: 0 20px 50px rgba(37,99,235,.25);
+        }
+        .btn {
+            display: inline-block; margin-top: 25px;
+            padding: 12px 30px; border-radius: 8px;
+            background: var(--primary); color: #fff;
+            text-decoration: none; font-weight: 600;
+        }
 
-/* SECTION */
-.section {
-  padding:60px 20px;
-  max-width:1000px;
-  margin:auto;
-}
+        .about-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .card { background: #fff; padding: 30px; border-radius: 16px; }
 
-.section h2 {
-  font-size:2rem;
-  margin-bottom:15px;
-}
+        .timeline { max-width: 800px; margin: auto; border-left: 3px solid var(--primary); padding-left: 30px; }
+        .timeline-item { margin-bottom: 40px; }
+        .timeline-date { color: var(--primary); font-weight: 700; }
 
-.gallery {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:15px;
-}
+        .contact-box p { margin-bottom: 10px; }
 
-.gallery img {
-  width:100%;
-  border-radius:10px;
-}
+        footer { background: var(--dark); color: #fff; text-align: center; padding: 40px 10%; }
 
-/* FOOTER */
-.footer {
-  background:#111;
-  color:#ddd;
-  padding:20px;
-  text-align:center;
-  margin-top:40px;
-}
-</style>
+        @media(max-width: 900px) {
+            .hero { flex-direction: column; text-align: center; padding-top: 150px; }
+            .hero img { display: none; }
+            .about-wrapper { grid-template-columns: 1fr; }
+            nav { display: none; }
+        }
+    </style>
 </head>
 <body>
 
-<!-- NAVBAR -->
-<div class="navbar">
-  <h3>Kawah Putih</h3>
-  <nav>
-    <a href="#" style="margin-right:15px;">Home</a>
-    <a href="#" style="margin-right:15px;">Gallery</a>
-    <a href="#" style="margin-right:15px;">Info</a>
-    <a href="#">Contact</a>
-  </nav>
-</div>
+<header>
+    <a href="#" class="logo">Fahri<span>Gunawan</span></a>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Profil</a></li>
+            <li><a href="#experience">Prestasi</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
 
-<!-- HERO -->
-<div class="hero">
-  <div>
-    <h1>Wisata Alam Kawah Putih</h1>
-    <p>Destinasi eksotis di Ciwidey Bandung dengan keindahan alam yang memukau, memadukan danau belerang dan suasana m mistis yang menenangkan.</p>
-  </div>
-</div>
+<section id="home" class="hero">
+    <div>
+        <h4>Portfolio Pribadi</h4>
+        <h1>Halo, Saya<br><span>Fahri Gunawan</span></h1>
+        <p>Siswa kelas 12 SMA di SMAN 1 Subang yang aktif, disiplin, dan berprestasi.</p>
+        <a href="#contact" class="btn">Hubungi Saya</a>
+    </div>
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9Y..." alt="Foto Profil Fahri Gunawan">
+</section>
 
-<!-- SECTION DESKRIPSI -->
-<div class="section">
-  <h2>Tentang Kawah Putih</h2>
-  <p>Kawah Putih adalah sebuah danau kawah vulkanik yang terletak di Ciwidey, Bandung. Tempat ini terkenal dengan air berwarna putih kehijauan yang berubah-ubah sesuai kondisi udara. Sangat cocok untuk wisata keluarga, fotografi, hingga sesi pre-wedding.</p>
-</div>
+<section id="about">
+    <h2 class="section-title">Profil <span>Singkat</span></h2>
+    <div class="about-wrapper">
+        <div>
+            <p><strong>Nama:</strong> Fahri Gunawan</p>
+            <p><strong>Tempat, Tanggal Lahir:</strong> Subang, 13 Mei 2008</p>
+            <p><strong>Pendidikan:</strong> Kelas 12 SMA – SMAN 1 Subang</p>
+            <p><strong>Status Keluarga:</strong> Anak pertama dari dua bersaudara</p>
+        </div>
+        <div class="card">
+            <p><strong>Alamat Lengkap:</strong></p>
+            <p>Blok Cicadas RW 03 RT 11<br>
+            Kode Pos 41212<br>
+            Kelurahan Subang, Kecamatan Subang<br>
+            Kabupaten Subang, Provinsi Jawa Barat<br>
+            Indonesia</p>
+        </div>
+    </div>
+</section>
 
-<!-- GALLERY -->
-<div class="section">
-  <h2>Galeri Kawah Putih</h2>
-  <div class="gallery">
-    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80">
-    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80">
-    <img src="https://images.unsplash.com/photo-1519817914152-22a51a0d0a6e?auto=format&fit=crop&w=600&q=80">
-  </div>
-</div>
+<section id="experience">
+    <h2 class="section-title">Prestasi <span>Akademik & Non-Akademik</span></h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <h3>Pramuka Garuda Penegak</h3>
+            <p>Menerima penghargaan Pramuka Garuda Penegak sebagai bentuk dedikasi, kedisiplinan, dan kepemimpinan.</p>
+        </div>
+    </div>
+</section>
 
-<!-- FOOTER -->
-<div class="footer">
-  &copy; 2025 Kawah Putih — All Rights Reserved.
-</div>
+<section id="contact">
+    <h2 class="section-title">Kontak <span>Saya</span></h2>
+    <div class="contact-box">
+        <p><i class="fas fa-phone"></i> +62 888 0187 3545</p>
+        <p><i class="fas fa-envelope"></i> fahgunawan968@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2024 Fahri Gunawan</p>
+    <small>SMAN 1 Subang – Jawa Barat</small>
+</footer>
 
 </body>
 </html>
